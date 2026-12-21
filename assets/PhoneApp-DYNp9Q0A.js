@@ -1,0 +1,1 @@
+import{j as e}from"./index-BxwgPmPQ.js";function s(){return e.jsxs("main",{style:{padding:"2rem",fontFamily:"system-ui, sans-serif"},children:[e.jsx("h1",{children:"Milan Notes"}),e.jsx("p",{children:"Phone app: coming soon."}),e.jsx("p",{style:{opacity:.6,fontSize:"0.8rem"},children:"dev+3017afb"})]})}export{s as PhoneApp};
