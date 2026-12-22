@@ -1,10 +1,10 @@
 // Offline cache for the phone app. The build writes a new BUILD_ID into this file
 // (scripts/stamp-sw.mjs), so every deploy reinstalls the worker, precaches the new
 // shell and assets, and drops the old cache on activate.
-const BUILD_ID = "dbe4544f64f7";
+const BUILD_ID = "505190ec97d6";
 const CACHE = `milan-notes-${BUILD_ID}`;
 // Every built file under assets/ (written by the build). Unstamped, it is a string.
-const PRECACHE = ["assets/PhoneApp-DYNp9Q0A.js","assets/index-BxwgPmPQ.js","assets/index-DZuc05mo.css"];
+const PRECACHE = ["assets/PhoneApp-BH75XXD9.js","assets/PhoneApp-NuiI9mi2.css","assets/index-0mlMXZWz.css","assets/index-DTHVB3-t.js"];
 const INDEX = new URL("./index.html", self.registration.scope).href;
 
 self.addEventListener("install", (event) => {
